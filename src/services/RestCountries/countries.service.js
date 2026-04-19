@@ -12,7 +12,7 @@ const countriesService = {
     },
 
     getAllCountriesForCards: async () => {
-        const response = await countriesApi.get(`region/all?fields=name,capital,region,population`)
+        const response = await countriesApi.get(`all?fields=name,capital,region,population`)
         return response.data
     }
 }
