@@ -31,11 +31,11 @@ function Header({changeCountries}) {
                 <div>
                     <nav>
                         <ul>
-                            <li onClick={() => {internalCountriesChange("europe")}}>Europa</li>
-                            <li onClick={() => {internalCountriesChange("america")}}>Americas</li>
-                            <li onClick={() => {internalCountriesChange("asia")}}>Asia</li>
-                            <li onClick={() => {internalCountriesChange("africa")}}>Africa</li>
-                            <li onClick={() => {internalCountriesChange("oceania")}}>Oceania</li>
+                            <li tabIndex={0} onClick={() => {internalCountriesChange("europe")}}>Europa</li>
+                            <li tabIndex={1} onClick={() => {internalCountriesChange("america")}}>Americas</li>
+                            <li tabIndex={2} onClick={() => {internalCountriesChange("asia")}}>Asia</li>
+                            <li tabIndex={3} onClick={() => {internalCountriesChange("africa")}}>Africa</li>
+                            <li tabIndex={4} onClick={() => {internalCountriesChange("oceania")}}>Oceania</li>
                         </ul>
                     </nav>
                 </div>

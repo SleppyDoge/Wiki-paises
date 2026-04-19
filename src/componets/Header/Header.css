@@ -11,6 +11,26 @@
 
 :root {
     --color-primary: #283373;
+    --color-item-normal: #50598d;
     --color-item-focus: #ff9800;
     --color-header-background: #f4f4f4;
+}
+
+h1 {
+    font-family: "Garamond", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 25px;
+    color: var(--color-primary);
+}
+
+li {
+    font-family: "Roboto", Arial, Helvetica, sans-serif;
+    color: var(--color-item-normal);
+}
+
+li:focus {
+    text-decoration: underline;
+    font-weight: bold;
+    color: var(--color-item-focus);
 }
