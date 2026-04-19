@@ -6,15 +6,13 @@ import Header from './Header/Header';
 function App() {
   const [countries, setCountries] = useState([]) 
 
-  function quickWrapper(regionResult){
-    console.log("Passado pelo Wrapper")
-    console.log(regionResult);
-    setCountries(regionResult);
+  function writeNames(countriesNames){
   }
 
   return (
     <>
-    <Header changeCountries={quickWrapper}/>
+    <Header changeCountries={setCountries}/>
+    <p>Teste: {countries.map(c => c.name.common).join(', ')}</p>
     </>
   )
 }
