@@ -12,7 +12,6 @@ function App() {
   return (
     <>
     <Header changeCountries={setCountries}/>
-    <p>Teste: {countries.map(c => c.name.common).join(', ')}</p>
     </>
   )
 }
