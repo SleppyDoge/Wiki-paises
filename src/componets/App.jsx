@@ -4,10 +4,11 @@ import Footer from './Footer/Footer';
 import Header from './Header/Header';
 
 function App() {
+  const [countries, setCountries] = useState([]) 
 
   return (
     <>
-    <Header />
+    <Header changeCountries={setCountries}/>
     </>
   )
 }
