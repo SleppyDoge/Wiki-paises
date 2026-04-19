@@ -6,9 +6,15 @@ import Header from './Header/Header';
 function App() {
   const [countries, setCountries] = useState([]) 
 
+  function quickWrapper(regionResult){
+    console.log("Passado pelo Wrapper")
+    console.log(regionResult);
+    setCountries(regionResult);
+  }
+
   return (
     <>
-    <Header changeCountries={setCountries}/>
+    <Header changeCountries={quickWrapper}/>
     </>
   )
 }

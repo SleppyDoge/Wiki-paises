@@ -1,13 +1,20 @@
+import countriesService from "../../services/RestCountries/countries.service";
 import "./Header.css"
 
-// faz a troca dos paises por regiao
-function internalCountriesChange(region) {
-    console.log(region);
-    // Apos pegar o resultado, trocar os paises
-    // changeCountries(countriesResult)
-}
+
 
 function Header({changeCountries}) {
+    
+    // faz a troca dos paises por regiao
+    async function internalCountriesChange(region) {
+        // Usar service para pedir informacoes relevantes aos cards a API ()
+        const regionResult = await countriesService.getRegionForCards(region); // Retorna promise
+        //Fazer um teste com o console
+        changeCountries(regionResult)
+    }
+
+
+
     return (
         <>
             <header className="header-background">
