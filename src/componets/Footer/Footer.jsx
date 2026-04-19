@@ -3,21 +3,10 @@ import "./Footer.css"
 function Footer() {
     return (
         <>
-        <div>
-            <div>
-
-            </div>
-            <div>
-                <nav>
-                    <ul>
-                        <li><a href="#">About the Atlas</a></li>
-                        <li><a href="#">Methodology</a></li>
-                        <li><a href="#">Data Sources</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
-                    </ul>
-                </nav>
-            </div>
-        </div>
+        <footer className="footer-background">
+            <h2>WikiPaíses</h2>
+            <p>Site feito por Miguel Colares</p>
+        </footer>
         </>
     )
 }

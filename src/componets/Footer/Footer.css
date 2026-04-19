@@ -1,0 +1,43 @@
+@font-face {
+    font-family: "Garamond";
+    src: url("../../assets/fonts/EBGaramond-VariableFont_wght.ttf");
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url("../../assets/fonts/Roboto-VariableFont_wdth\,wght.ttf")
+}
+
+:root {
+    --footer-background: #1b2451;
+    --footer-border: #242c54;
+    --footer-text-color-primary: #FFFFFF;
+    --footer-text-color-secondary: #555763;
+}
+
+.footer-background {
+    background-color: var(--footer-background);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100px;
+    padding-left: 20px;
+    border: 3px solid var(--footer-border);
+}
+
+h2 {
+    color: var(--footer-text-color-primary);
+    font-size: 18px;
+    margin-bottom: 3px;
+}
+
+p {
+    color: var(--footer-text-color-secondary);
+    font-size: 15px
+}
+
+@media screen and (min-width: 1024px) {
+    h2 {
+        font-size: 25px;
+    }
+}
