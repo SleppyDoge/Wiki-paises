@@ -6,12 +6,11 @@ import Header from './Header/Header';
 function App() {
   const [countries, setCountries] = useState([]) 
 
-  function writeNames(countriesNames){
-  }
-
   return (
     <>
-    <Header changeCountries={setCountries}/>
+    {/* <Header changeCountries={setCountries}/> */}
+    <Card />
+    {/* <Footer /> */}
     </>
   )
 }
