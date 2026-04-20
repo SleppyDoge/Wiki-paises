@@ -35,9 +35,8 @@ function Search({changeCountries, actualCountries}){
     }
 
     async function filterByName(name){
-        // Usar service para pedir informacoes relevantes aos cards a API ()
-        const regionResult = await countriesService.getAllCountriesForCards(); // Retorna promise
-        changeCountries(regionResult.filter((c) => c.name.common == name))
+        const regionResult = actualCountries.filter((c) => c.name.common == name)
+        changeCountries(regionResult)
     }
 
 
