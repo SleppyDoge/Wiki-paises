@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import Footer from './Footer/Footer';
 import Header from './Header/Header';
 import CardList from './CardList/CardList';
+import Search from './Search/Search';
 import countriesService from '../services/RestCountries/countries.service';
 
 function App() {
@@ -38,6 +39,7 @@ function idWrapper(args){
   return (
     <>
     <Header changeCountries={idWrapper}/>
+    <Search changeCountries={idWrapper} actualCountries={countries}/>
     <CardList countriesArray={countries}/>
     <Footer />
     </>

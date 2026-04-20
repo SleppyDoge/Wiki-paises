@@ -26,10 +26,10 @@
     color: #ff9800;
 }
 
-
-body {
-    background-color: aquamarine;
+.error-message {
+    text-align: center;
 }
+
 
 @media screen and (min-width: 726px) {
     .card-list-container {

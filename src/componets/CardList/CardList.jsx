@@ -15,8 +15,11 @@ function CardList({countriesArray}) {
     }, [countriesArray])
 
     function generateCards(countriesForCards){
-        return countriesArray.filter(c => c.id >= pages && c.id < pages + 8)
+        if(countriesArray.length > 0){
+            return countriesArray.filter(c => c.id >= pages && c.id < pages + 8)
                 .map(c => <Card countryInfo={c} key={c.id} className="child"/> )
+        }
+        return <h3 className="error-message">Não foi encontrado nenhum pais correspondente a sua busca</h3>
     }
 
     return (
