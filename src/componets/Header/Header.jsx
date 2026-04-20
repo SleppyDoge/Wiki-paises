@@ -10,6 +10,8 @@ function Header({changeCountries}) {
         // Usar service para pedir informacoes relevantes aos cards a API ()
         const regionResult = await countriesService.getRegionForCards(region); // Retorna promise
         //Fazer um teste com o console
+        console.log(regionResult)
+
         changeCountries(regionResult)
     }
 
@@ -17,6 +19,7 @@ function Header({changeCountries}) {
         // Usar service para pedir informacoes relevantes aos cards a API ()
         const regionResult = await countriesService.getAllCountriesForCards(); // Retorna promise
         //Fazer um teste com o console
+        console.log(regionResult)
         changeCountries(regionResult)
     }
 
