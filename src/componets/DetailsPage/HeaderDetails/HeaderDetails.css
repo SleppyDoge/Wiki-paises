@@ -60,6 +60,7 @@ h2 {
     font-family: "Garamond";
     font-size: 15px;
     color: #283373;
+    margin-top: 6px;
 }
 
 @media screen and (min-width: 550px) {
