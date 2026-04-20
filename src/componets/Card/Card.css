@@ -14,6 +14,10 @@
     --border-color: #b2b2b2;
 }
 
+body {
+    background-color: var(--border-color);
+}
+
 .region-Europe {
     background-color: #9adcfa;
     color: #101679;
@@ -37,8 +41,4 @@
 .region-Oceania {
     background-color: #f5ace5;
     color: #510f43;
-}
-
-svg {
-    color: #8085e5;
 }
