@@ -24,9 +24,9 @@ function App() {
 
   return (
     <>
-    {/* <Header changeCountries={setCountries}/> */}
-    <Card countryInfo={country}/>
-    {/* <Footer /> */}
+    <Header changeCountries={setCountries}/>
+    {/* <Card countryInfo={country}/> */}
+    <Footer />
     </>
   )
 }
