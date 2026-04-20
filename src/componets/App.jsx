@@ -39,7 +39,7 @@ function idWrapper(args){
     <>
     <Header changeCountries={idWrapper}/>
     <CardList countriesArray={countries}/>
-    {/* <Footer /> */}
+    <Footer />
     </>
   )
 }
