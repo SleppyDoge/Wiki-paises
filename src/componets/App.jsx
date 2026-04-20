@@ -8,8 +8,10 @@ import countriesService from '../services/RestCountries/countries.service';
 
 function App() {
   const [countries, setCountries] = useState([])
-  const [country, setCountry] = useState([])
 
+
+  //usado temporariamente para testar Card
+  const [country, setCountry] = useState([])
   useEffect(() => {
     async function fetchData(name) {
       const countryResult = await countriesService.getCountryByName("brazil")
@@ -24,9 +26,9 @@ function App() {
 
   return (
     <>
-    <Header changeCountries={setCountries}/>
-    {/* <Card countryInfo={country}/> */}
-    <Footer />
+    {/* <Header changeCountries={setCountries}/> */}
+    <Card countryInfo={country}/>
+    {/* <Footer /> */}
     </>
   )
 }
