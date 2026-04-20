@@ -25,19 +25,19 @@
     border: 3px solid var(--footer-border);
 }
 
-h2 {
+.footer-background h2 {
     color: var(--footer-text-color-primary);
     font-size: 18px;
     margin-bottom: 3px;
 }
 
-p {
+.footer-background p {
     color: var(--footer-text-color-secondary);
     font-size: 15px
 }
 
 @media screen and (min-width: 1024px) {
-    h2 {
+    .footer-background h2 {
         font-size: 25px;
     }
 }
