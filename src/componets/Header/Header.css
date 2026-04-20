@@ -17,7 +17,7 @@
     --color-header-background-secondary: #d6d2d2;
 }
 
-h1 {
+.header-titulo {
     font-family: "Garamond", sans-serif;
     font-weight: 700;
     font-style: italic;
@@ -25,21 +25,21 @@ h1 {
     color: var(--color-primary);
 }
 
-ul {
+.header-list {
     display: flex;
     flex-direction: column;
 }
 
-li {
+.header-list li {
     font-family: "Roboto", Arial, Helvetica, sans-serif;
     color: var(--color-item-normal);
 }
 
-h1, li {
+.header-titulo, .header-list li {
     margin: 3px 0;
 }
 
-li:focus {
+.header-list li:focus {
     text-decoration: underline;
     font-weight: bold;
     color: var(--color-item-focus);
@@ -58,15 +58,15 @@ li:focus {
         flex-direction: row;
     }
 
-    ul {
+    .header-list {
         flex-direction: row;
     }
 
-    h1, li {
+    .header-titulo, .header-list li {
     margin: 3px 10px;
 }
 
-    h1 {
+    .header-titulo {
         margin-right: 30px;
     }
 }

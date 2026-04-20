@@ -30,7 +30,7 @@ function Header({changeCountries}) {
                 </h1>
                 <div>
                     <nav>
-                        <ul>
+                        <ul className="header-list">
                             <li tabIndex={0} onClick={() => {internalCountriesChange("europe")}}>Europa</li>
                             <li tabIndex={1} onClick={() => {internalCountriesChange("america")}}>Americas</li>
                             <li tabIndex={2} onClick={() => {internalCountriesChange("asia")}}>Asia</li>

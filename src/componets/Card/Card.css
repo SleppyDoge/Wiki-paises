@@ -1,0 +1,44 @@
+@font-face {
+    font-family: "Garamond";
+    src: url("../../assets/fonts/EBGaramond-VariableFont_wght.ttf");
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url("../../assets/fonts/Roboto-VariableFont_wdth\,wght.ttf")
+}
+
+
+:root {
+    --primary-color: #FFFFFF;
+    --border-color: #b2b2b2;
+}
+
+body {
+    background-color: var(--border-color);
+}
+
+.region-Europe {
+    background-color: #9adcfa;
+    color: #101679;
+}
+
+.region-Asia {
+    background-color: #f8bbd0;
+    color: #680302;
+}
+
+.region-America {
+    background-color: #6ddb92;
+    color: #104001;
+}
+
+.region-Africa {
+    background-color: #eba973;
+    color: #542c0b;
+}
+
+.region-Oceania {
+    background-color: #f5ace5;
+    color: #510f43;
+}
