@@ -2,17 +2,33 @@ import './App.css'
 import { useEffect, useState } from 'react';
 import Footer from './Footer/Footer';
 import Header from './Header/Header';
-import Card from './Card/Card';
 import CardList from './CardList/CardList';
 import countriesService from '../services/RestCountries/countries.service';
 
 function App() {
   const [countries, setCountries] = useState([])
 
+  useEffect(() => {
+    async function fetchDataAll(){
+      const resultCountries = await countriesService.getAllCountriesForCards()
+      let id = 0
+      resultCountries.map((c) => {
+        id = id + 1;
+        c.id = id
+        return c
+      })
+
+      setCountries(resultCountries)
+    }
+    fetchDataAll()
+
+  }, [])
+
 
   return (
     <>
     {/* <Header changeCountries={setCountries}/> */}
+    <CardList countriesArray={countries}/>
     {/* <Footer /> */}
     </>
   )

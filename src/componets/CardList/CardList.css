@@ -1,0 +1,16 @@
+.card-list-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.container-container {
+    padding: 10px 50px;
+}
+
+
+body {
+    background-color: aquamarine;
+}
