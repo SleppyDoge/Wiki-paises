@@ -14,9 +14,6 @@
     --border-color: #b2b2b2;
 }
 
-body {
-    background-color: var(--border-color);
-}
 
 .Europe {
     background-color: #9adcfa;
