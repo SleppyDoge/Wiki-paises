@@ -16,10 +16,11 @@
     margin-bottom: 8px;
     font-size: 12px;
     background-color: #d7d3d3;
-    color: #FFFFFF;
+    color: #000000;
     padding-left: 10px;
     border-radius: 5px;
     border: #1b2451 solid 1px;
+    width: 100%;
 }
 
 .select-input {
@@ -35,4 +36,10 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+}
+
+
+.search-bar-area {
+    display: flex;
+    justify-content: right;
 }
