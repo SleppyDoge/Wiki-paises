@@ -1,6 +1,8 @@
 import "./Details.css"
 import countriesService from "../../services/RestCountries/countries.service";
 import { useEffect, useState } from "react";
+import Footer from "../MainPage/Footer/Footer";
+import HeaderDetails from "./HeaderDetails/HeaderDetails";
 
 function Details() {
 
@@ -17,6 +19,8 @@ function Details() {
 
     return (
         <>
+        <HeaderDetails />
+        {/* <Footer /> */}
         </>
     )
 }
