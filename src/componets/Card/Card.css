@@ -55,8 +55,9 @@ body {
     height: 200px;
     border-top-left-radius: 15px;
     border-top-right-radius: 15px;
-    background-size: cover;
+    background-size:cover;
     background-position: center;
+    background-repeat: no-repeat;
 }
 
 .country-info-container {
@@ -85,4 +86,8 @@ body {
     display: flex;
     flex-direction: row;
     align-items: center;
+}
+
+.Nepal {
+    background-size:contain
 }

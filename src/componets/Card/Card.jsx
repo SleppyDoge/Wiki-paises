@@ -13,7 +13,7 @@ function Card({countryInfo}){
         <div className="card-container">
             <div className="flag-container">
                 <div 
-                className="country-flag" 
+                className={`country-flag ${countryInfo.name.common}`} 
                 style={{backgroundImage: `url(${countryInfo.flags.svg})`}} ></div>
             </div>
             <div className="country-info-container">

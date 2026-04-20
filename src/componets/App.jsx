@@ -14,7 +14,7 @@ function App() {
   const [country, setCountry] = useState([])
   useEffect(() => {
     async function fetchData(name) {
-      const countryResult = await countriesService.getCountryByName("brazil")
+      const countryResult = await countriesService.getCountryByName("switzerland")
       setCountry(countryResult[0])
       console.log(countryResult)
     }
