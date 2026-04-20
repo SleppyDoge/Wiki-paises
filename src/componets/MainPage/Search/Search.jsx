@@ -1,6 +1,6 @@
 import { useState } from "react";
 import "./Search.css"
-import countriesService from "../../services/RestCountries/countries.service";
+import countriesService from "../../../services/RestCountries/countries.service";
 
 function Search({changeCountries, actualCountries}){
 

@@ -4,7 +4,7 @@ import Footer from './Footer/Footer';
 import Header from './Header/Header';
 import CardList from './CardList/CardList';
 import Search from './Search/Search';
-import countriesService from '../services/RestCountries/countries.service';
+import countriesService from '../../services/RestCountries/countries.service';
 
 function App() {
   const [countries, setCountries] = useState([])

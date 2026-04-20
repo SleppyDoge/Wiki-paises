@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import "./Card.css"
-import countriesService from "../../services/RestCountries/countries.service";
+import countriesService from "../../../services/RestCountries/countries.service";
 
 function Card({countryInfo}){
 
