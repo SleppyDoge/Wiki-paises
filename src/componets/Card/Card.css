@@ -40,6 +40,10 @@
     color: #510f43;
 }
 
+.Antarctic {
+    background-color: #969395;
+}
+
 .card-container {
     background-color: var(--primary-color);
     width: 300px;
