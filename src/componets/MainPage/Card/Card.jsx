@@ -1,16 +1,19 @@
 import { useEffect, useState } from "react";
 import "./Card.css"
 import countriesService from "../../../services/RestCountries/countries.service";
+import { useNavigate } from "react-router-dom";
 
 function Card({countryInfo}){
 
     //Guard clause, nao renderizado ate chegar
     if (!countryInfo || !countryInfo.flags) return null;
 
+    const navigate = useNavigate()
+
     // countryInfo tem que ter nome, regiao, capital, populacao e flag
     return (
         <>
-        <div className="card-container">
+        <div className="card-container" onClick={() => navigate(`/country/${countryInfo.cca3}`)}>
             <div className="flag-container">
                 <div 
                 className={`country-flag ${countryInfo.name.common}`} 
