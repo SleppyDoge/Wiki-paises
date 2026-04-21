@@ -4,7 +4,6 @@ function BannerDetails({countryInfo}) {
 
     //Guard clause, nao renderizado ate chegar
     if (!countryInfo || !countryInfo.flags) return null;
-    console.log(countryInfo)
 
     return (
         <>

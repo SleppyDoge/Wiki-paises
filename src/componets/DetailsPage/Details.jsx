@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Footer from "../MainPage/Footer/Footer";
 import HeaderDetails from "./HeaderDetails/HeaderDetails";
 import BannerDetails from "./BannerDetails/BannerDetails";
+import CardDetails from "./CardDetails/CardDetails"
 
 function Details() {
 
@@ -22,6 +23,7 @@ function Details() {
         <>
         <HeaderDetails />
         <BannerDetails countryInfo={countryData}/>
+        <CardDetails countryInfo={countryData}/>
         {/* <Footer /> */}
         </>
     )
