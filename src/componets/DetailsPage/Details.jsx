@@ -3,6 +3,7 @@ import countriesService from "../../services/RestCountries/countries.service";
 import { useEffect, useState } from "react";
 import Footer from "../MainPage/Footer/Footer";
 import HeaderDetails from "./HeaderDetails/HeaderDetails";
+import BannerDetails from "./BannerDetails/BannerDetails";
 
 function Details() {
 
@@ -20,6 +21,7 @@ function Details() {
     return (
         <>
         <HeaderDetails />
+        <BannerDetails countryInfo={countryData}/>
         {/* <Footer /> */}
         </>
     )
