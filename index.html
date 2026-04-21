@@ -4,8 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Wiki-paises</title>
-    <script type="module" crossorigin src="/Wiki-paises/assets/index--LbbntB_.js"></script>
-    <link rel="stylesheet" crossorigin href="/Wiki-paises/assets/index-Cl5ND9dn.css">
+    <script>
+    var p = new URLSearchParams(window.location.search).get('p');
+    if (p) window.history.replaceState(null, null, '/Wiki-paises/' + p);
+    </script>
+    <script type="module" crossorigin src="/Wiki-paises/assets/index-CcvTtcfm.js"></script>
+    <link rel="stylesheet" crossorigin href="/Wiki-paises/assets/index-CyDFPj6T.css">
   </head>
   <body>
     <div id="root"></div>
