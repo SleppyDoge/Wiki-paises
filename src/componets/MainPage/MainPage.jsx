@@ -1,4 +1,4 @@
-import './App.css'
+import './MainPage.css'
 import { useEffect, useState } from 'react';
 import Footer from './Footer/Footer';
 import Header from './Header/Header';

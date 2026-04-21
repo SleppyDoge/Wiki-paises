@@ -1,3 +1,4 @@
+import { useNavigate } from "react-router-dom";
 import countriesService from "../../../services/RestCountries/countries.service";
 import "./HeaderDetails.css"
 
@@ -5,10 +6,12 @@ import "./HeaderDetails.css"
 
 function HeaderDetails({changeCountries}) {
 
+    const navigate = useNavigate()
+
     return (
         <>
             <header className="header-background">
-                <h2 className="header-voltar">
+                <h2 className="header-voltar" onClick={() => navigate("/")}>
                     ←Voltar para a lista
                 </h2>
                 <h1 className="header-titulo">
