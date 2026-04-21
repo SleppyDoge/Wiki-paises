@@ -1,0 +1,82 @@
+@font-face {
+    font-family: "Garamond";
+    src: url("../../../assets/fonts/EBGaramond-VariableFont_wght.ttf");
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url("../../../assets/fonts/Roboto-VariableFont_wdth\,wght.ttf")
+}
+
+
+:root {
+    --color-primary: #283373;
+    --color-item-normal: #50598d;
+    --color-item-focus: #ff9800;
+    --color-header-background-primary: #f4f4f4;
+    --color-header-background-secondary: #d6d2d2;
+}
+
+.header-titulo {
+    font-family: "Garamond", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 25px;
+    color: var(--color-primary);
+}
+
+.header-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.header-list li {
+    font-family: "Roboto", Arial, Helvetica, sans-serif;
+    color: var(--color-item-normal);
+}
+
+.header-titulo, .header-list li {
+    margin: 5px 0;
+}
+
+.header-list li:focus {
+    text-decoration: underline;
+    font-weight: bold;
+    color: var(--color-item-focus);
+}
+
+.header-background {
+    background-color: var(--color-header-background-primary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 75px;
+    gap: 10px;
+    padding-left: 10px;
+}
+
+
+h2 {
+    font-family: "Garamond";
+    font-size: 15px;
+    color: #283373;
+    margin-top: 6px;
+}
+
+@media screen and (min-width: 550px) {
+    .header-background {
+        flex-direction: row;
+    }
+
+    .header-list {
+        flex-direction: row;
+    }
+
+    .header-titulo, .header-list li {
+    margin: 3px 10px;
+}
+
+    .header-titulo {
+        margin-right: 30px;
+    }
+}
